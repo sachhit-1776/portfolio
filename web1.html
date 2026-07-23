@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f0f4f8;
+}
+
+header{
+    background:#0077ff;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    width:80%;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+button{
+    background:#0077ff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056cc;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Sachhit Tripathy</h1>
+<p>Student | Karate Player | Web Developer</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am a student who enjoys coding, web development, and karate. I like building websites and learning new technology.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="card">
+HTML ⭐⭐⭐⭐☆
+</div>
+
+<div class="card">
+CSS ⭐⭐⭐☆☆
+</div>
+
+<div class="card">
+JavaScript ⭐⭐☆☆☆
+</div>
+
+<div class="card">
+Karate ⭐⭐⭐⭐⭐
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>My first personal portfolio website.</p>
+</div>
+
+<div class="card">
+<h3>Calculator</h3>
+<p>Made using HTML.</p>
+</div>
+
+<div class="card">
+<h3>Mini Game</h3>
+<p>A simple browser game.</p>
+</div>
+
+<button onclick="highFive()">🙌 Click Me</button>
+
+<script>
+function highFive() {
+    alert(
+`🖐️  HIGH FIVE!  🙌
+
+      ✋ 😄 🤚
+
+Thanks for visiting
+my portfolio!
+
+⭐ Keep Smiling ⭐`);
+}
+</script>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: secret </p>
+
+<p>Phone: +91 secret</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Your Name</p>
+
+</footer>
+
+<script>
+function welcome(){
+    alert("Welcome to my Portfolio Website!");
+}
+</script>
+</body>
+</html>
